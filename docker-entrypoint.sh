@@ -103,7 +103,7 @@ EOF
       -w start
 
     if [ "$POSTGRES_DB" != 'postgres' ]; then
-      psql -v ON_ERROR_STOP=1 --username "$POSTGRES_USER" --dbname postgres \
+      psql -v ON_ERROR_STOP=1 -h /var/run/postgresql --username "$POSTGRES_USER" --dbname postgres \
         --set=dbname="$POSTGRES_DB" <<-'EOSQL'
         SELECT format('CREATE DATABASE %I', :'dbname')
         WHERE NOT EXISTS (SELECT FROM pg_database WHERE datname = :'dbname')\gexec
@@ -126,11 +126,11 @@ EOSQL
             ;;
           *.sql)
             echo "$0: running $f"
-            psql -v ON_ERROR_STOP=1 --username "$POSTGRES_USER" --dbname "$POSTGRES_DB" -f "$f"
+            psql -v ON_ERROR_STOP=1 -h /var/run/postgresql --username "$POSTGRES_USER" --dbname "$POSTGRES_DB" -f "$f"
             ;;
           *.sql.gz)
             echo "$0: running $f"
-            gunzip -c "$f" | psql -v ON_ERROR_STOP=1 --username "$POSTGRES_USER" --dbname "$POSTGRES_DB"
+            gunzip -c "$f" | psql -v ON_ERROR_STOP=1 -h /var/run/postgresql --username "$POSTGRES_USER" --dbname "$POSTGRES_DB"
             ;;
           *)
             echo "$0: ignoring $f"

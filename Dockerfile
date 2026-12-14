@@ -61,6 +61,7 @@ RUN set -eux; \
     printf '%s  /tmp/postgresql.tar.bz2\n' "${PG_SHA256}" | sha256sum -c -; \
     tar -xjf /tmp/postgresql.tar.bz2 -C /usr/src/postgresql --strip-components=1; \
     rm -f /tmp/postgresql.tar.bz2; \
+    sed -ri 's!^#define DEFAULT_PGSOCKET_DIR .*!#define DEFAULT_PGSOCKET_DIR "/var/run/postgresql"!' src/include/pg_config_manual.h; \
     ./configure \
         --prefix=/usr/local \
         --with-openssl \
