@@ -20,7 +20,8 @@ cleanup() {
 }
 trap cleanup EXIT
 
-printf 'ci-smoke-pg-secret-98765' > "${SECRET_DIR}/pg_pass"
+SMOKE_PW="smoke-pg-$(date +%s)"
+printf '%s' "$SMOKE_PW" > "${SECRET_DIR}/pg_pass"
 chmod 0444 "${SECRET_DIR}/pg_pass"
 
 echo "== 1. Hardened rootless + read-only + Docker Secret (_FILE) run (uid 999, cap_drop ALL)"
@@ -48,7 +49,7 @@ test "$(docker exec "$NAME_OK" id -u)" = "999"
 test "$(docker exec "$NAME_OK" id -g)" = "999"
 
 echo "== 2. Verify TCP scram-sha-256 auth, CRUD, and contrib extension"
-RES="$(docker exec -e PGPASSWORD=ci-smoke-pg-secret-98765 "$NAME_OK" \
+RES="$(docker exec -e PGPASSWORD="$SMOKE_PW" "$NAME_OK" \
   psql -h 127.0.0.1 -U appuser -d appdb -tAc \
   "CREATE EXTENSION pgcrypto; CREATE TABLE smoke(id int, val text); INSERT INTO smoke VALUES (1, encode(digest('ok','sha256'),'hex')); SELECT count(*) FROM smoke;")"
 test "$RES" = "1"

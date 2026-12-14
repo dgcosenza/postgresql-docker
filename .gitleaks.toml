@@ -1,0 +1,12 @@
+title = "Gitleaks configuration for dgcosenza/postgresql-docker"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Ephemeral CI smoke-test dummy password in initial commit of tests/smoke.sh"
+paths = ['''^tests/smoke\.sh$''']
+regexTarget = "secret"
+regexes = [
+  '''^ci-smoke-pg-secret-98765$''',
+]
