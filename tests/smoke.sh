@@ -49,9 +49,12 @@ test "$(docker exec "$NAME_OK" id -u)" = "999"
 test "$(docker exec "$NAME_OK" id -g)" = "999"
 
 echo "== 2. Verify TCP scram-sha-256 auth, CRUD, and contrib extension"
+docker exec -e PGPASSWORD="$SMOKE_PW" "$NAME_OK" \
+  psql -v ON_ERROR_STOP=1 -h 127.0.0.1 -U appuser -d appdb -c \
+  "CREATE EXTENSION pgcrypto; CREATE TABLE smoke(id int, val text); INSERT INTO smoke VALUES (1, encode(digest('ok','sha256'),'hex'));"
 RES="$(docker exec -e PGPASSWORD="$SMOKE_PW" "$NAME_OK" \
-  psql -h 127.0.0.1 -U appuser -d appdb -tAc \
-  "CREATE EXTENSION pgcrypto; CREATE TABLE smoke(id int, val text); INSERT INTO smoke VALUES (1, encode(digest('ok','sha256'),'hex')); SELECT count(*) FROM smoke;")"
+  psql -v ON_ERROR_STOP=1 -h 127.0.0.1 -U appuser -d appdb -tAc "SELECT count(*) FROM smoke;" | tr -d '[:space:]')"
+echo "Row count: ${RES}"
 test "$RES" = "1"
 
 echo "== 3. Negative test: wrong password over TCP must fail"
