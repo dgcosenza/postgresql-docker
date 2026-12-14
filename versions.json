@@ -1,0 +1,15 @@
+{
+  "image": "dgcosenza/postgresql",
+  "upstream_name": "postgres/postgres",
+  "upstream_license": "PostgreSQL",
+  "packaging_license": "MIT",
+  "upstream_version": "18.7",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "signed": true,
+  "slsa_provenance": true,
+  "fixable_critical_high": 0,
+  "unfixed_cves": []
+}
