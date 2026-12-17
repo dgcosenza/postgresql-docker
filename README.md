@@ -58,14 +58,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 65.1 MB, arm64: 65.4 MB` |
-| Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/postgresql@sha256:191507d3d42839533fe7e91dd2604e236429213fd1562b53d2ff713e948cf1cf` |
-| GHCR mirror | `ghcr.io/dgcosenza/postgresql@sha256:191507d3d42839533fe7e91dd2604e236429213fd1562b53d2ff713e948cf1cf` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/postgresql@sha256:191507d3d42839533fe7e91dd2604e236429213fd1562b53d2ff713e948cf1cf` |
+| Last verified build (UTC) | `2026-12-17` |
+| Published multi-arch digest | `dgcosenza/postgresql@sha256:e75735dfb6aa78cb168837d6955ac72b12067fe6badbb88a4a52e57ce7f08164` |
+| GHCR mirror | `ghcr.io/dgcosenza/postgresql@sha256:e75735dfb6aa78cb168837d6955ac72b12067fe6badbb88a4a52e57ce7f08164` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/postgresql@sha256:e75735dfb6aa78cb168837d6955ac72b12067fe6badbb88a4a52e57ce7f08164` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (19 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (20 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-6653`, `CVE-2026-74860`, `CVE-2026-76642`, `CVE-2026-78408` (+9 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-6653`, `CVE-2026-74860`, `CVE-2026-76642` (+10 more in CI artifacts).
 <!-- versions:end -->
 
 ---

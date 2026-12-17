@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/postgresql` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [18.7] - 2026-12-17
+
+### Automated Daily Build
+- Verified components: PostgreSQL `18.7`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (20 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/postgresql@sha256:e75735dfb6aa78cb168837d6955ac72b12067fe6badbb88a4a52e57ce7f08164` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [18.7] - 2026-12-16
 
 ### Automated Daily Build
