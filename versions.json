@@ -23,9 +23,9 @@
   "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
   "build_date": "2026-12-21",
-  "built_at_utc": "2026-12-21T13:14:52Z",
-  "image_digest": "dgcosenza/postgresql@sha256:6b864f1b48a742043adc0560098bd3a557e14505c98394e4b0385c703ed0ddf0",
-  "ghcr_digest": "ghcr.io/dgcosenza/postgresql@sha256:6b864f1b48a742043adc0560098bd3a557e14505c98394e4b0385c703ed0ddf0",
+  "built_at_utc": "2026-12-21T20:52:50Z",
+  "image_digest": "dgcosenza/postgresql@sha256:671f1a9e14a6a0b0dd753831a90b0699245f187ca5e7e167546362dacd28f8b2",
+  "ghcr_digest": "ghcr.io/dgcosenza/postgresql@sha256:671f1a9e14a6a0b0dd753831a90b0699245f187ca5e7e167546362dacd28f8b2",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
