@@ -10,9 +10,8 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 - Verified components: PostgreSQL `18.7`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
 - Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
-- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (22 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/postgresql@sha256:d9008e75a281599b230f6237d3bba6c340045d29b5984b011461ddd18b953c61` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (23 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/postgresql@sha256:0e9f571f8246784c32cd1944245087fea5c325817774fe1546061cdca569855b` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ## [18.7] - 2026-12-21
 
 ### Automated Daily Build

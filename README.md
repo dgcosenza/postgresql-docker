@@ -61,13 +61,13 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 65.1 MB, arm64: 65.4 MB` |
 | Last verified build (UTC) | `2026-12-22` |
-| Published multi-arch digest | `dgcosenza/postgresql@sha256:d9008e75a281599b230f6237d3bba6c340045d29b5984b011461ddd18b953c61` |
-| GHCR mirror | `ghcr.io/dgcosenza/postgresql@sha256:d9008e75a281599b230f6237d3bba6c340045d29b5984b011461ddd18b953c61` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/postgresql@sha256:d9008e75a281599b230f6237d3bba6c340045d29b5984b011461ddd18b953c61` |
+| Published multi-arch digest | `dgcosenza/postgresql@sha256:0e9f571f8246784c32cd1944245087fea5c325817774fe1546061cdca569855b` |
+| GHCR mirror | `ghcr.io/dgcosenza/postgresql@sha256:0e9f571f8246784c32cd1944245087fea5c325817774fe1546061cdca569855b` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/postgresql@sha256:0e9f571f8246784c32cd1944245087fea5c325817774fe1546061cdca569855b` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (23 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-6653` (+12 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-146838`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-16742`, `CVE-2026-54369` (+13 more in CI artifacts).
 <!-- versions:end -->
 
 ---
