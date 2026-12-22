@@ -60,10 +60,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 65.1 MB, arm64: 65.4 MB` |
-| Last verified build (UTC) | `2026-12-21` |
-| Published multi-arch digest | `dgcosenza/postgresql@sha256:671f1a9e14a6a0b0dd753831a90b0699245f187ca5e7e167546362dacd28f8b2` |
-| GHCR mirror | `ghcr.io/dgcosenza/postgresql@sha256:671f1a9e14a6a0b0dd753831a90b0699245f187ca5e7e167546362dacd28f8b2` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/postgresql@sha256:671f1a9e14a6a0b0dd753831a90b0699245f187ca5e7e167546362dacd28f8b2` |
+| Last verified build (UTC) | `2026-12-22` |
+| Published multi-arch digest | `dgcosenza/postgresql@sha256:d9008e75a281599b230f6237d3bba6c340045d29b5984b011461ddd18b953c61` |
+| GHCR mirror | `ghcr.io/dgcosenza/postgresql@sha256:d9008e75a281599b230f6237d3bba6c340045d29b5984b011461ddd18b953c61` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/postgresql@sha256:d9008e75a281599b230f6237d3bba6c340045d29b5984b011461ddd18b953c61` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
 
