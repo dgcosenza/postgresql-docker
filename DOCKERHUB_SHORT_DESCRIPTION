@@ -1,1 +1,1 @@
-Hardened multi-arch PostgreSQL 18 compiled from source on Debian 13 (rootless, 0 fixable CVEs).
+PostgreSQL 18 relational SQL database (ICU/LZ4/Zstd/contrib). Rootless Debian 13, 0 fixable CVEs.
