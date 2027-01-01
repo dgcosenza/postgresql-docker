@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Databases & Caches):** Enterprise-grade relational SQL database server (PostgreSQL 18) compiled from source with ICU collation, OpenSSL, LZ4, Zstd, and contrib extensions.
+
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [PostgreSQL 18](https://www.postgresql.org/) compiled with OpenSSL, ICU, LZ4, Zstd, XML/XSLT, e2fs UUID, and full `contrib` extensions. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/postgresql`](https://hub.docker.com/r/dgcosenza/postgresql)
@@ -45,7 +47,7 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 
 `dgcosenza/postgresql` compiles official SHA-256-verified PostgreSQL 18 source releases on **Debian 13 (`trixie-slim`)** for both `linux/amd64` and `linux/arm64`:
 
-- **Drop-in compatible with `postgres:18`:** Supports `POSTGRES_PASSWORD_FILE` (Docker Secrets), `POSTGRES_USER`, `POSTGRES_DB`, `POSTGRES_INITDB_ARGS`, `scram-sha-256` default authentication, and `/docker-entrypoint-initdb.d/*.{sh,sql,sql.gz}` — while running **non-root (`USER postgres`, uid 999)** under `tini`.
+- **Drop-in compatible with `postgres:18`:** Supports `POSTGRES_PASSWORD_FILE` (Docker Secrets), `POSTGRES_USER`, `POSTGRES_DB`, `POSTGRES_INITDB_ARGS`, `scram-sha-256` default authentication, and `/docker-entrypoint-initdb.d/*.{sh,sql,sql.gz}` - while running **non-root (`USER postgres`, uid 999)** under `tini`.
 - **Rootless & read-only rootfs ready:** Verified natively on both architectures under `--read-only --cap-drop ALL --security-opt no-new-privileges:true`.
 - **Hardened supply chain:** Zero fixable CVEs (Trivy + Grype on SPDX SBOM), Dive `>= 95%`, keyless Cosign OIDC signatures, SPDX + CycloneDX SBOMs, SLSA Build L3 provenance, and identical multi-registry digests.
 
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/postgresql`), 
 | `18` | Moving | Latest verified PostgreSQL 18.x stable build. |
 | `latest` | Moving | Latest verified build tracking the newest official PostgreSQL 18 release. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -209,5 +211,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/postgresql-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (PostgreSQL):** `PostgreSQL` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/postgresql-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://www.postgresql.org/about/licence/).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/postgresql-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (PostgreSQL):** `PostgreSQL` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/postgresql-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://www.postgresql.org/about/licence/).
